@@ -1,0 +1,99 @@
+body{
+    font-family: Inter, Arial, Helvetica, sans-serif;
+    margin: 0px;
+    background-color: #1F2937;
+}
+#input-section{
+    padding: 34px 51px;
+    border:1px #6943FF solid;
+    margin-top: 0px;
+    background-color: #6943FF;
+    color: white;
+    text-align: center;
+}
+
+#app-title{
+    font-size: 28px;
+    font-weight: bolder;
+    letter-spacing: -0.03em;
+    margin: 0px;
+}
+
+#input-el{
+    box-sizing: border-box;
+    padding: 0px 21px;
+    margin-top: 30px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    height: 83px;
+    field-sizing: content;
+    min-width: 117px;
+    max-width: 500px;
+    text-align: center;
+    font-size: 58px;
+    font-weight: bolder;
+    border:2px solid #B295FF;
+    border-radius: 5px;
+    background-color: #6943FF;
+    color: #ffffff;
+}
+
+#convert-btn{
+    font-family: Inter, Arial;
+    margin-top: 27px;
+    background-color: #ffffff;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    border: 1px #ffffff solid;
+    border-radius: 5px;
+    text-align: center;
+    align-items: center;
+    width: 117px;
+    height: 42px;
+}
+
+#convert-btn:hover{
+    background-color: #f0f0f0;
+}
+
+
+#result-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border:1px #1F2937 solid;
+    margin: 0px;
+    background-color: #1F2937;
+    text-align: center;
+    padding: 0px;
+    padding-top: 30px;
+}
+
+.result{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 500px;
+    height: 109px;
+    margin: 0px;
+    background-color: #273549;
+    border-top-left-radius: 5px;
+    margin-bottom: 24px;
+}
+.imperial-title{
+    font-size: 20px;
+    color: #CCC1FF;
+    font-weight: bold;
+    margin: 0px;
+    margin-top: 31px;
+
+}
+.imperial-description{
+    color: #ffffff;
+    font-size: 16px;
+    margin: 0px;
+    margin-top: 13px;
+}
