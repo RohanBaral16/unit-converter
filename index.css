@@ -1,5 +1,5 @@
 body{
-    font-family: Inter, Arial, Helvetica, sans-serif;
+    font-family: Roboto, Arial, Helvetica, sans-serif;
     margin: 0px;
     background-color: #1F2937;
 }
@@ -40,7 +40,7 @@ body{
 }
 
 #convert-btn{
-    font-family: Inter, Arial;
+    font-family: Roboto, Arial;
     margin-top: 27px;
     background-color: #ffffff;
     font-size: 16px;
